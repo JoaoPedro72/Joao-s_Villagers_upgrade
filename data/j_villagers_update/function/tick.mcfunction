@@ -1,7 +1,5 @@
 schedule function j_villagers_update:tick 1t replace
 
-execute if score 40 j.ticks matches 1 as @e[type=villager,tag=!j.possui_profissao] unless data entity @s VillagerData{profession:"minecraft:none"} run function j_villagers_update:dar_tags_profissoes
-execute if score 40 j.ticks matches 1 as @e[type=villager,tag=j.possui_profissao] if data entity @s VillagerData{profession:"minecraft:none"} run function j_villagers_update:tirar_tags_profissoes
 
 execute as @e[tag=vilage,type=zombie_villager] run function j_villagers_update:zombie_villager
 execute as @e[tag=undead,type=villager] run function j_villagers_update:dar_tags
@@ -19,24 +17,34 @@ execute as @p at @s as @e[type=villager,distance=..12] unless score @s j.cooldow
 
 execute as @e[type=marker,tag=bola_de_fogo_mago] at @s run function j_villagers_update:mago/magia_mover
 
-function j_villagers_update:spawnar_guardas
 execute if score 20 j.ticks matches 16 run function j_villagers_update:bancadas/invocar_e_remover
 
-execute as @e[tag=undead] at @s run data modify entity @s last_hurt_by_mob set from entity @n[predicate=j_villagers_update:inimigos/undead, distance=..15, type=!witch] UUID
-execute as @e[tag=illager] at @s run data modify entity @s last_hurt_by_mob set from entity @n[predicate=j_villagers_update:inimigos/illager, distance=..15] UUID
 
+execute as @e[tag=undead] at @s run data modify entity @s last_hurt_by_mob set from entity @n[tag=undead_enemy, distance=..15, type=!witch] UUID
+execute as @e[tag=illager] at @s run data modify entity @s last_hurt_by_mob set from entity @n[tag=illager_enemy, distance=..15] UUID
+
+
+## FUNÇÕES QUE ACONTECEM APENAS DE DIA:
+execute unless predicate j_villagers_update:day run return fail
+
+# MARCAR EMPREGOS
+execute if score 40 j.ticks matches 1 as @e[type=villager,tag=!j.possui_profissao] unless data entity @s VillagerData{profession:"minecraft:none"} run function j_villagers_update:dar_tags_profissoes
+execute if score 40 j.ticks matches 1 as @e[type=villager,tag=j.possui_profissao] if data entity @s VillagerData{profession:"minecraft:none"} run function j_villagers_update:tirar_tags_profissoes
+
+# BANCADAS
 function j_villagers_update:bancadas/tick
 
+# FAZENDEIRO
 execute if score 20 j.ticks matches 10 as @e[type=villager,tag=j.fazendeiro] at @s run function j_villagers_update:fazendeiro/20tick
-#say teste 1
-execute unless predicate j_villagers_update:day run return fail
-#say teste dia
+
 # LENHADOR
 execute unless predicate j_villagers_update:folga unless predicate j_villagers_update:gather_time as @e[tag=j.lenhador] at @s run function j_villagers_update:profissoes/lenhador
 # CONSTRUTOR
 execute unless predicate j_villagers_update:folga unless predicate j_villagers_update:gather_time as @e[tag=j.construtor] at @s run function j_villagers_update:profissoes/construtor
 
+## FUNÇÕES QUE ACONTECEM NO HORARIO DE TRABALHO
 execute unless predicate j_villagers_update:work_time run return fail
+
 # clerico
 execute as @e[tag=j.clerico] at @s run function j_villagers_update:clerico/tick
 # ferreiros

@@ -1,6 +1,5 @@
 execute if score @s j.cooldown_virar matches 0 run rotate @s facing entity @n[tag=joao_raiz_da_arvore]
 
-data merge entity @s {NoAI:0b}
 effect give @s slowness 2 3 true
 scoreboard players set @s j.mob.speed 25
 
