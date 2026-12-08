@@ -3,6 +3,9 @@ tag @s remove perdido
 execute if entity @n[tag=agressive,distance=..15] run return fail
 execute unless score @s j.cooldown matches 0 run return fail
 
+data merge entity @s {NoAI:1b}
+data merge entity @s {NoAI:0b}
+
 execute if entity @n[tag=j.construcao,distance=..100] run return run function j_villagers_update:fazer/construir/main
 
 

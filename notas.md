@@ -45,7 +45,7 @@ classe missão
 - [ ] Otimizar as de guardas
 - [ ] Criar as das profições extras 
 ### Plantações
-- [ ] Limitar, 1 plantação para cada 4 vilagers
+- [x] Limitar, 1 plantação para cada 4 vilagers
 ### Invasões
 - [ ] Criar sistema de invazões
 - [ ] Adicionar chance de invasão uma vez a cada X dias (4 por hora)

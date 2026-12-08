@@ -6,6 +6,9 @@ kill @e[type=marker,tag=j_path_used,tag=!j_path]
 execute if score 100 j.ticks matches ..49 run data modify entity @s data."j.raycast".Rotation set value 11.25
 execute if score 100 j.ticks matches 50.. run data modify entity @s data."j.raycast".Rotation set value -11.25
 
+execute if score @s j.cooldown_virar matches 1.. if score 100 j.ticks matches ..49 run rotate @s ~-5 0
+execute if score @s j.cooldown_virar matches 1.. if score 100 j.ticks matches 50.. run rotate @s ~5 0
+
 execute align xyz positioned ~.5 ~ ~.5 rotated ~ 0 if function j_ai:obstaculo run return fail
 
 summon marker ^ ^ ^1.5 {Tags:["j_path","j_path_used"]}

@@ -10,6 +10,7 @@ execute if entity @s[tag=j.place.water_leaf] run fill ~ ~ ~ ~ ~ ~ oak_leaves[per
 execute if entity @s[tag=j.place.farmland] run fill ~ ~ ~ ~ ~ ~ farmland[moisture=7]
 execute if entity @s[tag=j.place.glass] run fill ~ ~ ~ ~ ~ ~ glass
 execute if entity @s[tag=j.place.glass_pane] run fill ~ ~ ~ ~ ~ ~ glass_pane
+execute if entity @s[tag=j.place.chest] run fill ~ ~ ~ ~ ~ ~ chest
 
 
 

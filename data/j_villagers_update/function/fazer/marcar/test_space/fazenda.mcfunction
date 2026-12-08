@@ -1,3 +1,10 @@
+execute store result score villagers j.num if entity @e[type=villager,distance=..100]
+execute store result score fazendas j.num if entity @e[tag=j.fazenda,distance=..100]
+
+scoreboard players operation villagers j.num /= 5 j.num
+
+execute if score fazendas j.num >= villagers j.num run return fail
+
 execute store result storage j:aux construcao int 1 run random value 0..2
 execute unless data storage j:aux {construcao:0} run return fail
 
