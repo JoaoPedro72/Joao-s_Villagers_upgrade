@@ -75,6 +75,7 @@ execute positioned ^-2 ^1 ^4 run summon marker ~ ~ ~ {Tags:["j.construcao","j.pl
 # 2 layer
 execute positioned ^01 ^2 ^ run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
 execute positioned ^02 ^2 ^ run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
+execute positioned ^00 ^2 ^ run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
 execute positioned ^-1 ^2 ^ run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
 execute positioned ^-2 ^2 ^ run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
 

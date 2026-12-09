@@ -1,0 +1,1 @@
+execute unless data entity @n[type=minecraft:villager] VillagerData{level:1} run tag @s add j.trocas_travadas

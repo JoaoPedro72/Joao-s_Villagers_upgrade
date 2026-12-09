@@ -133,13 +133,13 @@ execute positioned ^00 ^01 ^05 if block ~ ~ ~ #j_data:can_build_on run summon ma
 execute positioned ^01 ^01 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.chest"]}
 execute positioned ^02 ^01 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
 
-execute positioned ^-4 ^01 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
-execute positioned ^-3 ^01 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
-execute positioned ^-2 ^01 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
-execute positioned ^-1 ^01 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
-execute positioned ^00 ^01 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
-execute positioned ^01 ^01 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
-execute positioned ^02 ^01 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
+execute positioned ^-4 ^01 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
+execute positioned ^-3 ^01 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
+execute positioned ^-2 ^01 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
+execute positioned ^-1 ^01 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
+execute positioned ^00 ^01 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
+execute positioned ^01 ^01 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
+execute positioned ^02 ^01 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
 
 
 
@@ -192,13 +192,13 @@ execute positioned ^00 ^02 ^05 if block ~ ~ ~ #j_data:can_build_on run summon ma
 execute positioned ^01 ^02 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.chest"]}
 execute positioned ^02 ^02 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
 
-execute positioned ^-4 ^02 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
-execute positioned ^-3 ^02 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
-execute positioned ^-2 ^02 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
-execute positioned ^-1 ^02 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
-execute positioned ^00 ^02 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
-execute positioned ^01 ^02 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
-execute positioned ^02 ^02 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
+execute positioned ^-4 ^02 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
+execute positioned ^-3 ^02 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
+execute positioned ^-2 ^02 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
+execute positioned ^-1 ^02 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
+execute positioned ^00 ^02 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
+execute positioned ^01 ^02 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
+execute positioned ^02 ^02 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.log"]}
 
 
 
@@ -251,10 +251,10 @@ execute positioned ^00 ^03 ^05 if block ~ ~ ~ #j_data:can_build_on run summon ma
 execute positioned ^01 ^03 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.air"]}
 execute positioned ^02 ^03 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
 
-execute positioned ^-4 ^03 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
-execute positioned ^-3 ^03 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
-execute positioned ^-2 ^03 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
-execute positioned ^-1 ^03 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
-execute positioned ^00 ^03 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
-execute positioned ^01 ^03 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
-execute positioned ^02 ^03 ^05 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
+execute positioned ^-4 ^03 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
+execute positioned ^-3 ^03 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
+execute positioned ^-2 ^03 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
+execute positioned ^-1 ^03 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
+execute positioned ^00 ^03 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
+execute positioned ^01 ^03 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}
+execute positioned ^02 ^03 ^06 if block ~ ~ ~ #j_data:can_build_on run summon marker ~ ~ ~ {Tags:["j.construcao","j.place.wood_slab"]}

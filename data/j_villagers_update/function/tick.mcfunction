@@ -28,6 +28,7 @@ execute as @e[tag=illager] at @s run data modify entity @s last_hurt_by_mob set 
 execute unless predicate j_villagers_update:day run return fail
 
 # MARCAR EMPREGOS
+execute if score 40 j.ticks matches 1 as @e[type=villager,tag=!j.trocas_travadas] unless data entity @s VillagerData{profession:"minecraft:none"} run function j_villagers_update:trocas_travadas
 execute if score 40 j.ticks matches 1 as @e[type=villager,tag=!j.possui_profissao] unless data entity @s VillagerData{profession:"minecraft:none"} run function j_villagers_update:dar_tags_profissoes
 execute if score 40 j.ticks matches 1 as @e[type=villager,tag=j.possui_profissao] if data entity @s VillagerData{profession:"minecraft:none"} run function j_villagers_update:tirar_tags_profissoes
 

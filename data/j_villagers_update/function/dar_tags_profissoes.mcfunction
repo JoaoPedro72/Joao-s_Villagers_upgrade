@@ -10,6 +10,7 @@ execute if data entity @s[tag=!j.profissao_custom] VillagerData{profession:"mine
 execute if data entity @s[tag=!j.profissao_custom] VillagerData{profession:"minecraft:leatherworker"} run tag @s add j.coureiro
 execute if data entity @s[tag=!j.profissao_custom] VillagerData{profession:"minecraft:farmer"} run tag @s add j.fazendeiro
 execute if data entity @s[tag=!j.profissao_custom] VillagerData{profession:"minecraft:shepherd"} run tag @s add j.pastor
+execute if data entity @s[tag=!j.profissao_custom] VillagerData{profession:"minecraft:mason"} run tag @s add j.pedreiro
 
 
 tag @s add j.possui_profissao

@@ -10,7 +10,7 @@ classe missão
 
 # IDEIAS
 ### IA
-- [ ] Fazer virar de pouco em pouco quando no cooldown de focar no alvo
+- [x] Fazer virar de pouco em pouco quando no cooldown de focar no alvo
 ## Vila
 ### Construção
 - [ ] Consome recursos antes de começar
@@ -23,12 +23,12 @@ classe missão
 - [ ] Podem conter animais
 - [ ] Animais no cercado possuem tag
 - [ ] Matar animais do cercado diminui reputação
-- [ ] Limitar 1 cercado para cada 8 villagers
+- [x] Limitar 1 cercado para cada 5 villagers
 ### Adicionar estoque (construção já começa com bau)
-- [ ] Já começa com bau
-- [ ] vilagers vão ate o estoque para guardar items
-- [ ] 1 por vila
-- [ ] construção de maior prioridade
+- [x] Já começa com bau
+- [x] vilagers vão ate o estoque para guardar items
+- [x] 1 por vila
+- [x] construção de maior prioridade
 ### caravanas
 - [ ] aparecem de repente assim como o wandering trader
 - [ ] vão embora andando antes de sumir
@@ -43,7 +43,16 @@ classe missão
 - [ ] adicionar mineiro
 ### Bancadas
 - [ ] Otimizar as de guardas
-- [ ] Criar as das profições extras 
+- [ ] Criar as das profições extras
+- [ ] função lenhador
+- [x] função construtor
+- [ ] função mineiro
+- [ ] modelo lenhador
+- [ ] modelo construtor
+- [ ] modelo mineiro
+- [ ] crafting lenhador
+- [ ] crafting construtor
+- [ ] crafting mineiro
 ### Plantações
 - [x] Limitar, 1 plantação para cada 4 vilagers
 ### Invasões
@@ -55,8 +64,8 @@ classe missão
 ### Açougueiro
 - [ ] pode cozinhar a carne
 - [ ] adiciona a tag de comida de vilager a carne
-- [ ] habilitar drop dos animais novamente
-- [ ] coletar carne e couro
+- [x] habilitar drop dos animais novamente
+- [x] coletar carne e couro
 ### Reputação
 - [ ] Com -10 de reputação fica marcado como agressivo e iron golens e guardas te atacam
 - [ ] morrer recupera 1 de reputação ate 0

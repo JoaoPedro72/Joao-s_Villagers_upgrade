@@ -4,6 +4,9 @@
         "minecraft:beef",
         "minecraft:mutton",
         "minecraft:chicken",
-        "minecraft:porkchop"
+        "minecraft:porkchop",
+        "#logs",
+        "leather",
+        "#minecraft:wool"
     ]
 }
